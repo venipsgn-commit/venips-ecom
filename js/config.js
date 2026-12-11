@@ -57,8 +57,8 @@ window.STORE = {
   ],
   // Clé publique des notifications (la clé privée reste dans la base)
   vapidPublicKey: "BBQX-mnIiKJaIoufza_m1RmulWX4j6a8Y7hpvDGfQbvp88xpCzTj1gRMYmbu5ZQkrhrmUCbZRctVUPVLjIbo-qg",
-  orangeMoneyNumber: "+224 628 88 03 54",
-  mtnMoneyNumber: "+224 628 88 03 54",
+  orangeMoneyNumber: "+224 615 38 32 38",
+  mtnMoneyNumber: "+224 615 38 32 38",
 
   // Codes promo : CODE -> pourcentage de réduction
   promoCodes: {
