@@ -14,8 +14,8 @@ window.STORE = {
   logoImage: "images/logo.jpg", // mettre "" pour afficher le logo texte
 
   // Numéro WhatsApp qui reçoit les commandes (format international, sans + ni espaces)
-  whatsapp: "224628880354",
-  phoneDisplay: "+224 628 88 03 54",
+  whatsapp: "224615383238",
+  phoneDisplay: "+224 615 38 32 38",
   email: "venips.gn@gmail.com",
   address: "Conakry, République de Guinée",
   hours: "Lun – Sam : 8h00 – 20h00 · Dim : 10h00 – 18h00",
